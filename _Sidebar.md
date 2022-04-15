@@ -1,3 +1,3 @@
 * [[Home]]
-* [[Shadowrun-(Mega-Drive)]]
+* [[Shadowrun (Mega-Drive)]]
 * [[Shadowrun (SNES)]]
